@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://bi65fi6wxuvp0"]
+
+[ext_resource type="Script" uid="uid://b0bp4nlpb7q03" path="res://Scripts/Personagem.gd" id="1_u0opb"]
+[ext_resource type="Texture2D" uid="uid://d4iqrri7qvwyy" path="res://PNGs/PersonagemSprites/andarprsonagem1.png" id="2_hugk1"]
+[ext_resource type="Texture2D" uid="uid://b6oco05xn44p8" path="res://PNGs/PersonagemSprites/paradoprsonagem1.png" id="2_y0rq2"]
+[ext_resource type="Texture2D" uid="uid://dxntddogf4af8" path="res://PNGs/PersonagemSprites/andarprsonagem2.png" id="3_apbg8"]
+[ext_resource type="Texture2D" uid="uid://cvjghlrkd52c4" path="res://PNGs/PersonagemSprites/paradoprsonagem2.png" id="3_haeww"]
+[ext_resource type="Texture2D" uid="uid://tlorns3d7uuj" path="res://PNGs/PersonagemSprites/andarprsonagem3.png" id="4_j72k3"]
+[ext_resource type="Texture2D" uid="uid://1ib3btwepapi" path="res://PNGs/PersonagemSprites/andarprsonagem4.png" id="5_14eck"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_30qgr"]
+radius = 8.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_hugk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_apbg8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_j72k3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_14eck")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_y0rq2")
+}],
+"loop": 1,
+"name": &"Waking",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_y0rq2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_haeww")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(17, 20)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=525383431 groups=["Player"]]
+script = ExtResource("1_u0opb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=35578433]
+shape = SubResource("CapsuleShape2D_30qgr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=914163528]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"Waking"
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1207801559]
+position = Vector2(-0.5, 5)
+shape = SubResource("RectangleShape2D_g4v7s")

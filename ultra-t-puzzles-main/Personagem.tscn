@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bi65fi6wxuvp0"]
+
+[ext_resource type="Script" uid="uid://b0bp4nlpb7q03" path="res://Scripts/Personagem.gd" id="1_u0opb"]
+[ext_resource type="Texture2D" uid="uid://7uxjfcjruv1o" path="res://PNGs/Personagem.png" id="2_y0rq2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_y0rq2")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8udqy"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1565901773]
+script = ExtResource("1_u0opb")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=297664233]
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1107178314]
+shape = SubResource("CapsuleShape2D_8udqy")

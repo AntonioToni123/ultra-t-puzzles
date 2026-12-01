@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cjvomtwym5owk"]
+
+[ext_resource type="Script" uid="uid://bry7kn734lgro" path="res://Portalfim.gd" id="1_bagdj"]
+[ext_resource type="Texture2D" uid="uid://dcch6gemsh3tv" path="res://PNGs/portaldefimultraplataforme.png" id="2_aamt4"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 33.955853
+
+[node name="Area2D" type="Area2D" unique_id=1085572293]
+script = ExtResource("1_bagdj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1583707529]
+texture = ExtResource("2_aamt4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2144130647]
+shape = SubResource("CircleShape2D_g4v7s")
