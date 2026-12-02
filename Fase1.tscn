@@ -7,8 +7,8 @@
 [ext_resource type="Texture2D" uid="uid://dgapf11vldfpl" path="res://PNGs/ChaoPadrao.png" id="3_pxgxs"]
 [ext_resource type="PackedScene" uid="uid://c5kb3qc8cjxfj" path="res://Espinho.tscn" id="5_27f5k"]
 [ext_resource type="PackedScene" uid="uid://cr75hhf7wt8o8" path="res://Button.tscn" id="6_ydvti"]
-[ext_resource type="PackedScene" uid="uid://cjvomtwym5owk" path="res://Portal.tscn" id="7_1wj8m"]
 [ext_resource type="PackedScene" uid="uid://l1uk80aeur3e" path="res://Blocao.tscn" id="9_7apqb"]
+[ext_resource type="PackedScene" uid="uid://bbo6733c57pl5" path="res://Chave.tscn" id="9_pyyah"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jbg0w"]
 texture = ExtResource("3_pxgxs")
@@ -102,5 +102,5 @@ tile_set = SubResource("TileSet_g4v7s")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=282374672]
 libraries/ = SubResource("AnimationLibrary_jbg0w")
 
-[node name="Area2D2" parent="." unique_id=1085572293 instance=ExtResource("7_1wj8m")]
-position = Vector2(504, 214)
+[node name="RigidBody2D6" parent="." unique_id=780862874 instance=ExtResource("9_pyyah")]
+position = Vector2(321, 278)

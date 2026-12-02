@@ -1,4 +1,6 @@
 extends Area2D
+@export var AreaVeficarChave:Area2D
+@export var _AnimatedSprite2D:AnimatedSprite2D
 
 
 # Called when the node enters the scene tree for the first time.

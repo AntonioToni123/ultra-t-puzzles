@@ -57,5 +57,4 @@ func _process(delta: float) -> void:
 		carregando=false
 func Morrer(ComoMorreu:String):
 	death=true;
-	TextureDeath.visible=true
-	TextureDeath.MostrarLabel(ComoMorreu)
+

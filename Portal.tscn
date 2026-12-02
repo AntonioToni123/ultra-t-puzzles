@@ -1,16 +1,82 @@
 [gd_scene format=3 uid="uid://cjvomtwym5owk"]
 
 [ext_resource type="Script" uid="uid://bry7kn734lgro" path="res://Portalfim.gd" id="1_bagdj"]
-[ext_resource type="Texture2D" uid="uid://dcch6gemsh3tv" path="res://PNGs/portaldefimultraplataforme.png" id="2_aamt4"]
+[ext_resource type="Texture2D" uid="uid://bxl224rh2pcqe" path="res://PNGs/PortalSprites/PortalAbrindo1.png" id="2_slpnx"]
+[ext_resource type="Texture2D" uid="uid://drfyf2jk4wjr4" path="res://PNGs/PortalSprites/PortalAbrindo2.png" id="3_n77ni"]
+[ext_resource type="Texture2D" uid="uid://bivf5lacpya8q" path="res://PNGs/PortalSprites/PortalAbrindo3.png" id="4_htslx"]
+[ext_resource type="Texture2D" uid="uid://ddn47ektwxc7d" path="res://PNGs/PortalSprites/PortalAbrindo4.png" id="5_wisf3"]
+[ext_resource type="Texture2D" uid="uid://c45h8ibo5436s" path="res://PNGs/PortalSprites/PortalAbrindo5.png" id="6_y0c5j"]
+[ext_resource type="Texture2D" uid="uid://bdvy202d11yko" path="res://PNGs/PortalSprites/PortalAbrindo6.png" id="7_o5qii"]
+[ext_resource type="Texture2D" uid="uid://bwr62jjmroocs" path="res://PNGs/PortalSprites/PortalAbrindo7.png" id="8_el80d"]
+[ext_resource type="Texture2D" uid="uid://if6dk5yequvj" path="res://PNGs/PortalSprites/PortalAbrindo8.png" id="9_3267t"]
+[ext_resource type="Texture2D" uid="uid://baqlidwec53vy" path="res://PNGs/PortalSprites/Default 1.png" id="10_5xwh8"]
+[ext_resource type="Texture2D" uid="uid://duoofh5g07adj" path="res://PNGs/PortalSprites/Default 2.png" id="11_8y4sy"]
+[ext_resource type="Texture2D" uid="uid://djpx8pexc1jxu" path="res://PNGs/PortalSprites/Default 3.png" id="12_gv4c5"]
+[ext_resource type="Texture2D" uid="uid://coqht08mkjmf6" path="res://PNGs/PortalSprites/Default 4.png" id="13_03hlc"]
+[ext_resource type="Texture2D" uid="uid://dk7bavwlge5ya" path="res://PNGs/PortalSprites/Default 5.png" id="14_h6b83"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
 radius = 33.955853
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_slpnx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_n77ni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_htslx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_wisf3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_y0c5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_o5qii")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_el80d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_3267t")
+}],
+"loop": 0,
+"name": &"Open",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_5xwh8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_8y4sy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_gv4c5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_03hlc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_h6b83")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [node name="Area2D" type="Area2D" unique_id=1085572293]
 script = ExtResource("1_bagdj")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1583707529]
-texture = ExtResource("2_aamt4")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2144130647]
 shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1287774772]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"Open"
+autoplay = "default"
