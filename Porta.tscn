@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bwrr4t2ot1mpc"]
 
-[ext_resource type="Script" uid="uid://x7svuq3ogixt" path="res://Porta.gd" id="1_nd536"]
+[ext_resource type="Script" uid="uid://x7svuq3ogixt" path="res://Scripts/Porta.gd" id="1_nd536"]
 [ext_resource type="Texture2D" uid="uid://60d0gf1ex2aj" path="res://PNGs/PortaTrancada.png" id="2_ynnn0"]
 [ext_resource type="PackedScene" uid="uid://38mn5fenk64o" path="res://victory.tscn" id="3_y2fdt"]
 [ext_resource type="Texture2D" uid="uid://do1p0s3q6wa32" path="res://PNGs/PortaAberta.png" id="4_xs4im"]

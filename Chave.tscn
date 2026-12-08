@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bbo6733c57pl5"]
 
-[ext_resource type="Script" uid="uid://dlpcqihg4rwm7" path="res://Chave.gd" id="1_bamqm"]
+[ext_resource type="Script" uid="uid://dlpcqihg4rwm7" path="res://Scripts/Chave.gd" id="1_bamqm"]
 [ext_resource type="Texture2D" uid="uid://djy66mc7i7xp4" path="res://PNGs/Chave-Recovere.png" id="2_uldbt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bt7wuub5yy1er"]
 
 [ext_resource type="Texture2D" uid="uid://b3s5ucn38c4h7" path="res://PNGs/Star.png" id="1_gv6bu"]
-[ext_resource type="Script" uid="uid://du5q76a5fkjlo" path="res://Star.gd" id="2_12qeu"]
+[ext_resource type="Script" uid="uid://du5q76a5fkjlo" path="res://Scripts/Star.gd" id="2_12qeu"]
 
 [sub_resource type="Animation" id="Animation_gv6bu"]
 resource_name = "Aparecer"

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://202t5kfwiri7"]
 
-[ext_resource type="Script" uid="uid://b560pcm2six28" path="res://TempoDeinicio.gd" id="1_wejkp"]
+[ext_resource type="Script" uid="uid://b560pcm2six28" path="res://Scripts/TempoDeinicio.gd" id="1_wejkp"]
 [ext_resource type="Texture2D" uid="uid://bule55m8dsl4w" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar1.png" id="2_8802b"]
 [ext_resource type="Texture2D" uid="uid://bbnj4jlyvd118" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar2.png" id="3_igt2v"]
 [ext_resource type="Texture2D" uid="uid://dl4rcainfwfn2" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar3.png" id="4_i864a"]

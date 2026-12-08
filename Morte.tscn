@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://2j8m24cjmols" path="res://PNGs/Fundo.png" id="1_2amgu"]
 [ext_resource type="Texture2D" uid="uid://dn674n88avv7r" path="res://PNGs/RefazButton.png" id="2_hrjg6"]
-[ext_resource type="Script" uid="uid://dxhbkp6nyrfnb" path="res://restart_button.gd" id="3_a50lj"]
+[ext_resource type="Script" uid="uid://dxhbkp6nyrfnb" path="res://Scripts/restart_button.gd" id="3_a50lj"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=1766901112]
 
