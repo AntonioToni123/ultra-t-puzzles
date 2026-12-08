@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bhnv6v1s01lc"]
+
+[ext_resource type="Texture2D" uid="uid://dgapf11vldfpl" path="res://PNGs/ChaoPadrao.png" id="1_eu68t"]
+[ext_resource type="PackedScene" uid="uid://c5yntkkn65jpg" path="res://Chao.tscn" id="2_6qhk7"]
+[ext_resource type="PackedScene" uid="uid://c5kb3qc8cjxfj" path="res://Espinho.tscn" id="3_6qhk7"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xtnfd"]
+texture = ExtResource("1_eu68t")
+0:0/0 = 0
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_smqnp"]
+scenes/1/scene = ExtResource("2_6qhk7")
+scenes/2/scene = ExtResource("3_6qhk7")
+scenes/3/scene = ExtResource("3_6qhk7")
+
+[sub_resource type="TileSet" id="TileSet_g4v7s"]
+sources/0 = SubResource("TileSetAtlasSource_xtnfd")
+sources/1 = SubResource("TileSetScenesCollectionSource_smqnp")
+
+[node name="TileMapLayer" type="TileMapLayer" unique_id=257976471]
+tile_set = SubResource("TileSet_g4v7s")

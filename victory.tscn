@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://38mn5fenk64o"]
+
+[ext_resource type="Script" uid="uid://brjj12chxqgk3" path="res://Guivictory.gd" id="1_pg2b1"]
+[ext_resource type="Texture2D" uid="uid://c61q1i7n0xym6" path="res://PNGs/Win/WinAnimtionINicial9.png" id="2_j3yce"]
+[ext_resource type="Texture2D" uid="uid://bmrpqn2vsssax" path="res://PNGs/Win/WinAnimtionINicial8.png" id="3_1s7n3"]
+[ext_resource type="Texture2D" uid="uid://b6ndggcra8hwx" path="res://PNGs/Win/WinAnimtionINicial7.png" id="4_3is75"]
+[ext_resource type="Texture2D" uid="uid://dsudh2sn4h6w0" path="res://PNGs/Win/WinAnimtionINicial6.png" id="5_iskvh"]
+[ext_resource type="Texture2D" uid="uid://ckn7f83cvfle8" path="res://PNGs/Win/WinAnimtionINicial5.png" id="6_mp2je"]
+[ext_resource type="Texture2D" uid="uid://bwed6by0bckqq" path="res://PNGs/Win/WinAnimtionINicial4.png" id="7_qs43y"]
+[ext_resource type="Texture2D" uid="uid://bmsbqthcvnm3i" path="res://PNGs/Win/WinAnimtionINicial3.png" id="8_apfhr"]
+[ext_resource type="Texture2D" uid="uid://c4xf84lat2uub" path="res://PNGs/Win/WinAnimtionINicial2.png" id="9_u4nyp"]
+[ext_resource type="Texture2D" uid="uid://cf5hvg6ymrjys" path="res://PNGs/Win/WinAnimtionINicial1.png" id="10_ia82a"]
+[ext_resource type="Texture2D" uid="uid://ch4lb2lc8tocc" path="res://PNGs/NextLevelButton.png" id="11_pxomf"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_j3yce")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1s7n3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3is75")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_iskvh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_mp2je")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_qs43y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_apfhr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_u4nyp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ia82a")
+}],
+"loop": 0,
+"name": &"WinAnimation",
+"speed": 10.0
+}]
+
+[node name="Control" type="CanvasLayer" unique_id=653701600 node_paths=PackedStringArray("ButtonNextLevel")]
+process_mode = 3
+script = ExtResource("1_pg2b1")
+ButtonNextLevel = NodePath("TextureButton")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=722322006]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CenterContainer" unique_id=603931763]
+position = Vector2(19.000002, 0)
+scale = Vector2(1.0584615, 1)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"WinAnimation"
+frame = 8
+frame_progress = 1.0
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1402112936]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -72.0
+offset_top = 58.0
+offset_right = 73.0
+offset_bottom = 115.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("11_pxomf")

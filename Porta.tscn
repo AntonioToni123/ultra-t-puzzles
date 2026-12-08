@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bwrr4t2ot1mpc"]
+
+[ext_resource type="Script" uid="uid://x7svuq3ogixt" path="res://Porta.gd" id="1_nd536"]
+[ext_resource type="Texture2D" uid="uid://60d0gf1ex2aj" path="res://PNGs/PortaTrancada.png" id="2_ynnn0"]
+[ext_resource type="PackedScene" uid="uid://38mn5fenk64o" path="res://victory.tscn" id="3_y2fdt"]
+[ext_resource type="Texture2D" uid="uid://do1p0s3q6wa32" path="res://PNGs/PortaAberta.png" id="4_xs4im"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(50, 64)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(62, 75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_57qmd"]
+size = Vector2(50, 65)
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=26328072 node_paths=PackedStringArray("AreaChave", "AreaPlayer", "_Sprite_opened", "_Sprite_Closed", "GuiVictory")]
+mass = 1000.0
+script = ExtResource("1_nd536")
+AreaChave = NodePath("Area2D")
+AreaPlayer = NodePath("Area2D2")
+_Sprite_opened = NodePath("Sprite2D2")
+_Sprite_Closed = NodePath("Sprite2D")
+GuiVictory = NodePath("Control")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2062234115]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=396910272]
+texture = ExtResource("2_ynnn0")
+
+[node name="Control" parent="." unique_id=670552596 instance=ExtResource("3_y2fdt")]
+visible = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1138327704]
+visible = false
+texture = ExtResource("4_xs4im")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=813446779]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1188394450]
+position = Vector2(1, -0.5)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="Area2D2" type="Area2D" parent="." unique_id=1874283187]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=1477143369]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_57qmd")

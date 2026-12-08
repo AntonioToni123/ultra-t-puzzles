@@ -49,6 +49,7 @@ animations = [{
 size = Vector2(17, 20)
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=525383431 groups=["Player"]]
+platform_on_leave = 2
 script = ExtResource("1_u0opb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=35578433]

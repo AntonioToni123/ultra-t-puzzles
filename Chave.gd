@@ -6,6 +6,7 @@ var Player
 var Seguir:=false
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	add_to_group("Chave")
 	Player = get_tree().get_first_node_in_group("Player")
 	_Area2D.body_entered.connect(_Body_Entered)
 func _Body_Entered(body):

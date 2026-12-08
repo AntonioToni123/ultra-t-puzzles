@@ -1,8 +1,8 @@
 extends CharacterBody2D
-
 @onready var _AnimatedSprite2D:AnimatedSprite2D = $AnimatedSprite2D
+@export var Morte:CanvasLayer
 var  SPEED = 250.0
-var JUMP_VELOCITY = -300.0
+var JUMP_VELOCITY = -350.0
 var ActionDown=false
 var carregando=false
 var directionn
@@ -28,7 +28,7 @@ func _physics_process(delta: float) -> void:
 	if not Puxado:
 		var direction := Input.get_axis("ui_left", "ui_right")
 		if direction and not death:
-
+			_AnimatedSprite2D.play("Waking")
 			directionn=direction
 			if directionn==1:
 				_AnimatedSprite2D.flip_h=false
@@ -36,6 +36,7 @@ func _physics_process(delta: float) -> void:
 				_AnimatedSprite2D.flip_h=true
 			velocity.x = direction * SPEED 	
 		else:
+			_AnimatedSprite2D.play("default")
 			velocity.x = move_toward(velocity.x, 0, SPEED)
 	else:
 		if AreaOPuxando!=null:
@@ -45,7 +46,7 @@ func _physics_process(delta: float) -> void:
 			velocity = velocity.lerp(Velocidade, 10.0 * delta)
 	move_and_slide()
 func _process(delta: float) -> void:
-	if death: return
+	if death: Morte.visible=true; return
 	if Input.is_action_pressed("ui_down") and is_on_floor():
 		ActionDown=true
 	else:
@@ -58,3 +59,4 @@ func _process(delta: float) -> void:
 func Morrer(ComoMorreu:String):
 	death=true;
 
+	

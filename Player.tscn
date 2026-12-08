@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://1ib3btwepapi" path="res://PNGs/PersonagemSprites/andarprsonagem4.png" id="5_3tkgg"]
 [ext_resource type="Texture2D" uid="uid://b6oco05xn44p8" path="res://PNGs/PersonagemSprites/paradoprsonagem1.png" id="6_l6ohk"]
 [ext_resource type="Texture2D" uid="uid://cvjghlrkd52c4" path="res://PNGs/PersonagemSprites/paradoprsonagem2.png" id="7_oudfo"]
+[ext_resource type="PackedScene" uid="uid://cw5pjxmn5pmrm" path="res://Morte.tscn" id="8_5ncpa"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_30qgr"]
 radius = 8.0
@@ -48,8 +49,10 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(17, 20)
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=525383431 groups=["Player"]]
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=525383431 node_paths=PackedStringArray("Morte") groups=["Player"]]
+platform_on_leave = 1
 script = ExtResource("1_dtqjt")
+Morte = NodePath("CanvasLayer")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=35578433]
 shape = SubResource("CapsuleShape2D_30qgr")
@@ -61,3 +64,6 @@ animation = &"Waking"
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1207801559]
 position = Vector2(-0.5, 5)
 shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="CanvasLayer" parent="." unique_id=1766901112 instance=ExtResource("8_5ncpa")]
+visible = false

@@ -11,14 +11,19 @@ config_version=5
 [application]
 
 config/name="Ultra TPuzzles"
-run/main_scene="uid://cgtox8l3ldcc8"
+run/main_scene="uid://bp7mie7pbg562"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+FasesGeral="*uid://dvh5yftu4sjl0"
 
 [display]
 
 window/size/viewport_width=650
 window/size/viewport_height=350
+window/size/maximize_disabled=true
 window/stretch/mode="viewport"
 window/light_projectors/filter=3
 window/decals/filter=3
@@ -29,6 +34,13 @@ window/screen_space_roughness_limiter/enabled=true
 
 Blocomovivel=""
 Player=""
+
+[gui]
+
+fonts/dynamic_fonts/use_oversampling=false
+theme/default_font_antialiasing=0
+theme/default_font_subpixel_positioning=2
+theme/custom_font="uid://dk8dbd12bisso"
 
 [physics]
 

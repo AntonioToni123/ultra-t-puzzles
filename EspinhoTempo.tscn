@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://202t5kfwiri7"]
+
+[ext_resource type="Script" uid="uid://b560pcm2six28" path="res://TempoDeinicio.gd" id="1_wejkp"]
+[ext_resource type="Texture2D" uid="uid://bule55m8dsl4w" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar1.png" id="2_8802b"]
+[ext_resource type="Texture2D" uid="uid://bbnj4jlyvd118" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar2.png" id="3_igt2v"]
+[ext_resource type="Texture2D" uid="uid://dl4rcainfwfn2" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar3.png" id="4_i864a"]
+[ext_resource type="Texture2D" uid="uid://mn1nk7c88e3q" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar4.png" id="5_cncwa"]
+[ext_resource type="Texture2D" uid="uid://ho3e4t66evsh" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar5.png" id="6_gbpl4"]
+[ext_resource type="Texture2D" uid="uid://b1gh2iw3pcm4p" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar6.png" id="7_4xesx"]
+[ext_resource type="Texture2D" uid="uid://qkr036twb6ft" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar7.png" id="8_s8hdx"]
+[ext_resource type="Texture2D" uid="uid://c6qv1sunidib0" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar8.png" id="9_x0u88"]
+[ext_resource type="Texture2D" uid="uid://ldq6br2mftpd" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar9.png" id="10_eauv8"]
+[ext_resource type="Texture2D" uid="uid://rcw3jw7d0ih8" path="res://PNGs/Espinhovoltaranimation/EspinhoVoltar10.png" id="11_7l6os"]
+[ext_resource type="Texture2D" uid="uid://djo4rftjhaq0n" path="res://PNGs/Espinho.png" id="12_qw3qf"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_8802b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_igt2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_i864a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_cncwa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_gbpl4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4xesx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_s8hdx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_x0u88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_eauv8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7l6os")
+}],
+"loop": 0,
+"name": &"Ativar",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_7l6os")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_eauv8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_x0u88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_s8hdx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4xesx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_gbpl4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_cncwa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_i864a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_igt2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_8802b")
+}],
+"loop": 0,
+"name": &"Desativar",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_qw3qf")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(18, 3)
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_yf5fn"]
+points = PackedVector2Array(-8, 7, 8, 7, 0, -10)
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1327409958 node_paths=PackedStringArray("_Area2D", "_AnimatedSprite2D")]
+script = ExtResource("1_wejkp")
+Intervalo_de_Ativo_Inativo = 1.0
+ComecaAtivo = true
+_Area2D = NodePath("Area2D")
+_AnimatedSprite2D = NodePath("AnimatedSprite2D3")
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="." unique_id=1378540863]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"Desativar"
+frame = 9
+frame_progress = 1.0
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=136344375]
+position = Vector2(0, 8.5)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1263050590]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=224832178]
+shape = SubResource("ConvexPolygonShape2D_yf5fn")

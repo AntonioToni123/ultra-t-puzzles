@@ -70,8 +70,14 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="Area2D" type="Area2D" unique_id=1085572293]
+[sub_resource type="CircleShape2D" id="CircleShape2D_yf5fn"]
+radius = 17.117243
+
+[node name="Area2D" type="Area2D" unique_id=1085572293 node_paths=PackedStringArray("AreaVeficarChave", "_AnimatedSprite2D")]
 script = ExtResource("1_bagdj")
+AreaVeficarChave = NodePath("Area2D")
+_AnimatedSprite2D = NodePath("AnimatedSprite2D")
+GuiVitoria = "uid://38mn5fenk64o"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2144130647]
 shape = SubResource("CircleShape2D_g4v7s")
@@ -80,3 +86,8 @@ shape = SubResource("CircleShape2D_g4v7s")
 sprite_frames = SubResource("SpriteFrames_g4v7s")
 animation = &"Open"
 autoplay = "default"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1456417037]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=103233140]
+shape = SubResource("CircleShape2D_yf5fn")
